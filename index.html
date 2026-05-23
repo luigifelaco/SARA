@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestro rincón</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="love-page">
+    <section class="memory-card" aria-label="Galería de recuerdos">
+      <div class="soft-light light-one"></div>
+      <div class="soft-light light-two"></div>
+
+      <div class="content">
+        <p class="eyebrow">Para cuando nos echemos de menos</p>
+        <h1>Nuestro pequeño lugar</h1>
+        <p class="subtitle">
+          Entra cuando me extrañes. Toca la foto y deja que aparezca otro recuerdo nuestro.
+        </p>
+
+        <button class="photo-frame" id="photoButton" type="button" aria-label="Cambiar foto">
+          <img id="memoryImage" src="assets/fotos/foto-1.jpeg" alt="Recuerdo nuestro" />
+          <span class="tap-hint">Toca para cambiar</span>
+        </button>
+
+        <p class="message" id="memoryText">
+          No es solo una foto. Es otro motivo para volver a sonreír.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
