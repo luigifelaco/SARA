@@ -13,15 +13,15 @@
 */
 
 const imageFiles = [
-  "foto-1.JPEG",
-  "foto-2.JPEG",
-  "foto-3.JPEG",
-  "foto-4.JPEG",
-  "foto-5.JPEG",
-  "foto-6.JPEG",
-  "foto-7.JPEG",
-  "foto-8.JPEG",
-  "foto-9.JPEG"
+  "foto-1.jpeg",
+  "foto-2.jpeg",
+  "foto-3.jpeg",
+  "foto-4.jpeg",
+  "foto-5.jpeg",
+  "foto-6.jpeg",
+  "foto-7.jpeg",
+  "foto-8.jpeg",
+  "foto-9.jpeg"
 ];
 
 const phrases = [
